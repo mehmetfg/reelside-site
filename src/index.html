@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-ink="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Reelside: Cassette & Vinyl player for your own music</title>
+<meta name="description" content="Play your own music on a 3D cassette player and record player, on iPhone, iPad and iPhone Duo. Scroll and watch it work.">
+<link rel="canonical" href="https://mehmetfg.github.io/reelside-site/">
+<link rel="icon" href="media/icon.png">
+<meta name="theme-color" content="#f3e6c8">
+<meta property="og:title" content="Reelside: Cassette & Vinyl">
+<meta property="og:description" content="Your own music on a tape and a record you work by hand.">
+<meta property="og:image" content="https://mehmetfg.github.io/reelside-site/media/duo-open.jpg">
+<link rel="preload" href="stage/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>/*css*/</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="bar">
+<a class="brand" href="#top"><img src="media/icon.png" alt="" width="34" height="34">Reelside</a>
+<a class="button small" href="https://apps.apple.com/app/id6851062145">Get the app</a>
+</header>
+<main id="top">
+<section data-scene style="--long:1.9"><div class="copy">
+<h1>Your phone, a cassette player.</h1>
+<p>Reelside plays your own music on a tape you put in by hand.</p>
+<div class="row"><a class="button" href="https://apps.apple.com/app/id6851062145">Get it on the App Store</a></div>
+<p class="note">$2.99 in the US, paid once. No ads, no subscription, no account.</p>
+</div><img class="still" src="media/player.jpg" alt="Cassette player on an iPhone" loading="lazy"></section>
+
+<section data-scene class="right" style="--long:2.2"><div class="copy">
+<h2>Swing the door open.</h2>
+<p>Use a finger. Inside are the reels, the rollers and the head.</p>
+</div></section>
+
+<section data-scene class="right" style="--long:3"><div class="copy">
+<h2>Every album is a tape.</h2>
+<p>Each has a handwritten title, a side A and a side B. Pick one from the rack and drop it in.</p>
+</div><img class="still" src="media/tape-rack.jpg" alt="Tapes in a rack under the open player" loading="lazy"></section>
+
+<section data-scene style="--long:2.4"><div class="copy">
+<h2>Shut it. The music starts.</h2>
+<p>The head moves up to the tape and the reels begin to turn.</p>
+<button class="button" data-play="Press play" aria-pressed="false"><i></i><span>Press play</span></button>
+<p class="note">Bach, Goldberg Aria, played by Kimiko Ishizaka (CC0). It is on one of the three starter tapes.</p>
+</div></section>
+
+<section data-scene style="--long:2.8"><div class="copy">
+<h2>Every part does its job.</h2>
+<p>Reels, rollers, head and keys each move on their own. Put a finger on a reel and you wind the tape by hand.</p>
+<p class="note" data-live>Drag the player to turn it.</p>
+</div></section>
+
+<section data-scene style="--long:4.6"><div class="copy">
+<h2>Nine colors.</h2>
+<p id="colour-name" aria-live="polite">Seventy-Two</p>
+<div class="colours" role="group" aria-label="Paint the player" data-live>/*colours*/</div>
+<p>Pick one here and the machine is repainted. In the app, the record player changes with it.</p>
+</div></section>
+
+<section data-scene class="top" style="--long:4.2"><div class="copy">
+<h2>On iPhone Duo, the phone is the machine.</h2>
+<p>Shut, it is the player. Open the phone and you open the door. Half open on a table, it is a record player.</p>
+</div><img class="still" src="media/duo-open.jpg" alt="Reelside on an open iPhone Duo" loading="lazy"></section>
+
+<section data-scene style="--long:3.2"><div class="copy">
+<h2>Drop the needle.</h2>
+<p>Press start. The arm travels across, the needle lands, and only then does the music begin.</p>
+<button class="button" data-play="Start the record" aria-pressed="false"><i></i><span>Start the record</span></button>
+</div><img class="still" src="media/record-player.jpg" alt="Record player with its cover up" loading="lazy"></section>
+
+<section data-scene style="--long:2.2"><div class="copy">
+<h2>Write on the tape.</h2>
+<p>In Reelside the titles are yours to write. Try one.</p>
+<label class="write" data-live><span>Title</span><input id="tape-title" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Sunday Morning"></label>
+<div class="shells" role="group" aria-label="Color of the tape" data-live>/*shells*/</div>
+</div></section>
+
+<section data-scene style="--long:2.6"><div class="copy">
+<h2>Now play it on your phone.</h2>
+<p>Bring your MP3, AAC, ALAC, FLAC, WAV and AIFF files, or the songs you own in your Music library.</p>
+<div class="row"><a class="button" href="https://apps.apple.com/app/id6851062145">Get Reelside</a></div>
+<p class="note">For iPhone, iPad and iPhone Duo with iOS 18 or later. Songs streamed with an Apple Music subscription are protected and cannot be played.</p>
+</div></section>
+</main>
+
+<footer>
+<div class="grid">
+<div><h2>How do I add music?</h2><p>Open the shelf, tap the list button, then the plus button. Pick audio files or a folder, or allow the Music library to use songs you own. You can also copy files into the Reelside folder in the Files app.</p><p><a href="play-mp3-on-iphone.html">How to play your own MP3 and FLAC files on iPhone</a></p></div>
+<div id="support"><h2>Support</h2><p>Questions or a problem? <a href="https://github.com/mehmetfg/reelside-site/issues">Write to us here</a>; we read every message.</p></div>
+<div><h2>Starter tapes</h2><p>Mozart, <i>Eine kleine Nachtmusik</i> (Musopen, public domain); Mozart, <i>Rondo alla Turca</i> (Romuald Greiss, public domain); Bach, <i>Goldberg Variations: Aria</i> (Kimiko Ishizaka, Open Goldberg Variations, CC0); Albinoni, <i>Oboe Concerto Op. 9 No. 2: Adagio</i> (Musopen, CC0).</p></div>
+<div><h2>Press</h2><p><a href="media/reelside-press.zip">Icon and nine screenshots (ZIP)</a>. You may use them in any article about Reelside. Made by Mehmet Fatih Göçgün, an independent developer.</p></div>
+</div>
+<small>The machine on this page is the 3D model from the app. The page keeps your tape title and color in this browser only. <a href="privacy.html">Privacy Policy</a></small>
+</footer>
+<script type="module" src="stage/stage.js"></script>
+</body>
+</html>

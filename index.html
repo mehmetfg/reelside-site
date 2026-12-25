@@ -1,43 +1,98 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-ink="dark">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Reelside: Cassette & Vinyl player for your own music</title>
-<meta name="description" content="Play your own music on a 3D cassette player and record player, on iPhone, iPad and iPhone Duo.">
+<meta name="description" content="Play your own music on a 3D cassette player and record player, on iPhone, iPad and iPhone Duo. Scroll and watch it work.">
 <link rel="canonical" href="https://mehmetfg.github.io/reelside-site/">
 <link rel="icon" href="media/icon.png">
+<meta name="theme-color" content="#f3e6c8">
 <meta property="og:title" content="Reelside: Cassette & Vinyl">
 <meta property="og:description" content="Your own music on a tape and a record you work by hand.">
 <meta property="og:image" content="https://mehmetfg.github.io/reelside-site/media/duo-open.jpg">
-<style>
-body{font:17px/1.6 -apple-system,Georgia,serif;max-width:720px;margin:48px auto;padding:0 20px;color:#2b2018;background:#f6ecd6}
-h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{font-size:22px;margin-top:2em}a{color:#a03f15}img{max-width:100%;height:auto}
-.icon{width:88px;border-radius:20px}.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.shots img,.wide{border-radius:14px;display:block}
-.buy{display:inline-block;background:#2b2018;color:#f6ecd6;padding:12px 22px;border-radius:12px;text-decoration:none}
-</style>
-<img class="icon" src="media/icon.png" alt="Reelside icon" width="88" height="88">
-<h1>Your own music, on a tape you put in by hand</h1>
-<p>Reelside is a cassette player and a record player in 3D for iPhone, iPad and iPhone Duo. Swing the door open with a finger, drop in a tape, shut it, and the music starts.</p>
-<p><a class="buy" href="https://apps.apple.com/app/id6851062145">Get Reelside on the App Store</a></p>
-<p>$2.99 in the US, paid once. No ads, no subscription, no account. Needs iOS 18 or later.</p>
-<div class="shots">
-<img src="media/player.jpg" alt="Cassette player with a tape inside, on a wooden table" width="552" height="1200">
-<img src="media/tape-rack.jpg" alt="The open player above a rack of tapes with handwritten titles" width="552" height="1200">
-<img src="media/record-player.jpg" alt="Red record player with its cover up and the needle on the record" width="552" height="1200">
+<link rel="preload" href="stage/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Fraunces;src:url(stage/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:Public Sans;src:url(stage/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:Caveat;src:url(stage/caveat.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:Caveat;src:url(stage/caveat-ext.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}:root{--page:#f3e6c8;--ink:#26180f;--soft:rgba(38,24,15,.78);--line:rgba(38,24,15,.28);--solid:#26180f;--on-solid:#fff6e6}:root[data-ink=light]{--ink:#fff6e6;--soft:rgba(255,246,230,.86);--line:rgba(255,246,230,.36);--solid:#fff6e6;--on-solid:#26180f}*{box-sizing:border-box}html{background:var(--page);-webkit-text-size-adjust:100%}body{margin:0;color:var(--ink);font:400 18px/1.55 Public Sans,system-ui,sans-serif;transition:color .35s;overflow-x:clip}#stage{position:fixed;inset:0;width:100%;height:100lvh;z-index:0;opacity:0;transition:opacity 1s}.ready #stage{opacity:1}a{color:inherit}h1,h2{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 0;font-weight:800;line-height:.98;letter-spacing:-.025em;margin:0;text-wrap:balance}h1{font-size:clamp(2.9rem,6.6vw,6.6rem)}h2{font-size:clamp(2.5rem,5.4vw,5.4rem)}.bar{position:fixed;z-index:3;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px max(20px,4vw);pointer-events:none}.bar>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}.brand img{width:34px;height:34px;border-radius:9px}.button{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:14px;background:var(--solid);color:var(--on-solid);font:650 17px/1 Public Sans,sans-serif;text-decoration:none;cursor:pointer;transition:background .35s,color .35s,transform .2s}.button:active{transform:scale(.97)}.button.small{min-height:44px;padding:0 18px;font-size:15px}.button i{width:0;height:0;border:7px solid transparent;border-left:11px solid;border-right:0}.button[aria-pressed=true] i{width:12px;height:12px;border:0;background:currentColor}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}main{position:relative;z-index:1}section[data-scene]{position:relative;height:calc(var(--long)*100svh)}.copy{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;width:min(43vw,640px);margin-left:max(4vw,calc(50vw - 660px));will-change:opacity,transform}.right .copy{margin-left:auto;margin-right:max(4vw,calc(50vw - 660px));width:min(36vw,540px)}.top .copy{width:auto;max-width:980px;margin:0 auto;padding-top:11svh;justify-content:flex-start;align-items:center;text-align:center;gap:14px}.copy p{margin:0;max-width:34ch;font-size:clamp(1.06rem,1.45vw,1.36rem);color:var(--soft);transition:color .35s}.top .copy p{max-width:56ch}.copy .note{font-size:.95rem;max-width:44ch}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.colours{display:grid;grid-template-columns:repeat(9,44px);gap:6px}.colours button{width:44px;height:44px;border-radius:50%;border:3px solid transparent;padding:4px;background:none;cursor:pointer}.colours button:before{content:"";display:block;width:100%;height:100%;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1.5px #00000038}.colours button[aria-pressed=true]{border-color:var(--ink)}#colour-name{font:800 clamp(1.5rem,2.4vw,2.2rem)/1 Fraunces,serif;color:var(--ink)}.write{display:block;width:min(100%,420px)}.write span{display:block;font-weight:650;margin-bottom:8px}.write input{width:100%;height:64px;padding:0 20px;border-radius:14px;border:2px solid var(--ink);background:#fffaf0e6;color:#21245c;font:700 34px/1 Caveat,cursive}.shells{display:flex;gap:8px}.shells button{width:58px;height:44px;border-radius:9px;border:3px solid transparent;background:var(--c) content-box;padding:3px;cursor:pointer}.shells button[aria-pressed=true]{border-color:var(--ink)}.still{display:none}.flat .still{display:block;position:absolute;right:6vw;top:14svh;height:72svh;width:auto;max-width:44vw;object-fit:contain;border-radius:22px}.flat .right .still{right:auto;left:6vw}.flat section[data-scene]{height:100svh}.flat [data-live]{display:none}footer{position:relative;z-index:2;background:#f3e6c8;color:#26180f;--ink:#26180f;padding:12svh max(20px,calc(50vw - 520px)) 8svh}footer h2{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.01em}footer .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 64px}footer p{margin:.7em 0 0;max-width:60ch}footer small{display:block;margin-top:64px;font-size:.95rem;color:#26180fc7}@media(max-width:820px),(max-aspect-ratio:95/100){.copy,.right .copy,.top .copy{width:auto;max-width:560px;margin:0 auto;padding:0 22px max(26px,env(safe-area-inset-bottom));justify-content:flex-end;align-items:flex-start;text-align:left;gap:12px}.copy p{font-size:1.05rem;max-width:38ch}h1{font-size:clamp(2.5rem,11.6vw,4rem)}h2{font-size:clamp(2.2rem,10vw,3.6rem)}.copy .note{font-size:.9rem}.colours{grid-template-columns:repeat(9,minmax(0,1fr));width:100%;gap:0}.colours button{width:100%;max-width:44px;padding:3px}.bar{padding:12px 16px}.flat .still,.flat .right .still{left:0;right:0;margin:auto;top:9svh;height:46svh;max-width:88vw}footer .grid{grid-template-columns:1fr;gap:36px}}@media(max-height:640px)and (min-aspect-ratio:95/100){h1{font-size:2.9rem}h2{font-size:2.5rem}.copy{gap:12px}.copy p{font-size:1rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="bar">
+<a class="brand" href="#top"><img src="media/icon.png" alt="" width="34" height="34">Reelside</a>
+<a class="button small" href="https://apps.apple.com/app/id6851062145">Get the app</a>
+</header>
+<main id="top">
+<section data-scene style="--long:1.9"><div class="copy">
+<h1>Your phone, a cassette player.</h1>
+<p>Reelside plays your own music on a tape you put in by hand.</p>
+<div class="row"><a class="button" href="https://apps.apple.com/app/id6851062145">Get it on the App Store</a></div>
+<p class="note">$2.99 in the US, paid once. No ads, no subscription, no account.</p>
+</div><img class="still" src="media/player.jpg" alt="Cassette player on an iPhone" loading="lazy"></section>
+
+<section data-scene class="right" style="--long:2.2"><div class="copy">
+<h2>Swing the door open.</h2>
+<p>Use a finger. Inside are the reels, the rollers and the head.</p>
+</div></section>
+
+<section data-scene class="right" style="--long:3"><div class="copy">
+<h2>Every album is a tape.</h2>
+<p>Each has a handwritten title, a side A and a side B. Pick one from the rack and drop it in.</p>
+</div><img class="still" src="media/tape-rack.jpg" alt="Tapes in a rack under the open player" loading="lazy"></section>
+
+<section data-scene style="--long:2.4"><div class="copy">
+<h2>Shut it. The music starts.</h2>
+<p>The head moves up to the tape and the reels begin to turn.</p>
+<button class="button" data-play="Press play" aria-pressed="false"><i></i><span>Press play</span></button>
+<p class="note">Bach, Goldberg Aria, played by Kimiko Ishizaka (CC0). It is on one of the three starter tapes.</p>
+</div></section>
+
+<section data-scene style="--long:2.8"><div class="copy">
+<h2>Every part does its job.</h2>
+<p>Reels, rollers, head and keys each move on their own. Put a finger on a reel and you wind the tape by hand.</p>
+<p class="note" data-live>Drag the player to turn it.</p>
+</div></section>
+
+<section data-scene style="--long:4.6"><div class="copy">
+<h2>Nine colors.</h2>
+<p id="colour-name" aria-live="polite">Seventy-Two</p>
+<div class="colours" role="group" aria-label="Paint the player" data-live><button data-colour="seventyTwo" aria-label="Seventy-Two" aria-pressed="false" style="--c:#ebddbe"></button><button data-colour="sunbeam" aria-label="Sunbeam" aria-pressed="false" style="--c:#f9c513"></button><button data-colour="mintCondition" aria-label="Mint Condition" aria-pressed="false" style="--c:#a9e3cb"></button><button data-colour="lagoon" aria-label="Lagoon" aria-pressed="false" style="--c:#1a8693"></button><button data-colour="bubblegum" aria-label="Bubblegum" aria-pressed="false" style="--c:#ff7db4"></button><button data-colour="ice" aria-label="Ice" aria-pressed="false" style="--c:#ddf1fa"></button><button data-colour="neonNight" aria-label="Neon Night" aria-pressed="false" style="--c:#1a1440"></button><button data-colour="graphite" aria-label="Graphite" aria-pressed="false" style="--c:#55585c"></button><button data-colour="cherry" aria-label="Cherry" aria-pressed="false" style="--c:#c4141f"></button></div>
+<p>Pick one here and the machine is repainted. In the app, the record player changes with it.</p>
+</div></section>
+
+<section data-scene class="top" style="--long:4.2"><div class="copy">
+<h2>On iPhone Duo, the phone is the machine.</h2>
+<p>Shut, it is the player. Open the phone and you open the door. Half open on a table, it is a record player.</p>
+</div><img class="still" src="media/duo-open.jpg" alt="Reelside on an open iPhone Duo" loading="lazy"></section>
+
+<section data-scene style="--long:3.2"><div class="copy">
+<h2>Drop the needle.</h2>
+<p>Press start. The arm travels across, the needle lands, and only then does the music begin.</p>
+<button class="button" data-play="Start the record" aria-pressed="false"><i></i><span>Start the record</span></button>
+</div><img class="still" src="media/record-player.jpg" alt="Record player with its cover up" loading="lazy"></section>
+
+<section data-scene style="--long:2.2"><div class="copy">
+<h2>Write on the tape.</h2>
+<p>In Reelside the titles are yours to write. Try one.</p>
+<label class="write" data-live><span>Title</span><input id="tape-title" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Sunday Morning"></label>
+<div class="shells" role="group" aria-label="Color of the tape" data-live><button data-shell="red" aria-label="Red" aria-pressed="false" style="--c:#c4231c"></button><button data-shell="blue" aria-label="Blue" aria-pressed="false" style="--c:#1f4fb0"></button><button data-shell="yellow" aria-label="Yellow" aria-pressed="false" style="--c:#e8b21c"></button><button data-shell="white" aria-label="White" aria-pressed="false" style="--c:#f2f1ee"></button><button data-shell="black" aria-label="Black" aria-pressed="false" style="--c:#1c1d20"></button></div>
+</div></section>
+
+<section data-scene style="--long:2.6"><div class="copy">
+<h2>Now play it on your phone.</h2>
+<p>Bring your MP3, AAC, ALAC, FLAC, WAV and AIFF files, or the songs you own in your Music library.</p>
+<div class="row"><a class="button" href="https://apps.apple.com/app/id6851062145">Get Reelside</a></div>
+<p class="note">For iPhone, iPad and iPhone Duo with iOS 18 or later. Songs streamed with an Apple Music subscription are protected and cannot be played.</p>
+</div></section>
+</main>
+
+<footer>
+<div class="grid">
+<div><h2>How do I add music?</h2><p>Open the shelf, tap the list button, then the plus button. Pick audio files or a folder, or allow the Music library to use songs you own. You can also copy files into the Reelside folder in the Files app.</p><p><a href="play-mp3-on-iphone.html">How to play your own MP3 and FLAC files on iPhone</a></p></div>
+<div id="support"><h2>Support</h2><p>Questions or a problem? <a href="https://github.com/mehmetfg/reelside-site/issues">Write to us here</a>; we read every message.</p></div>
+<div><h2>Starter tapes</h2><p>Mozart, <i>Eine kleine Nachtmusik</i> (Musopen, public domain); Mozart, <i>Rondo alla Turca</i> (Romuald Greiss, public domain); Bach, <i>Goldberg Variations: Aria</i> (Kimiko Ishizaka, Open Goldberg Variations, CC0); Albinoni, <i>Oboe Concerto Op. 9 No. 2: Adagio</i> (Musopen, CC0).</p></div>
+<div><h2>Press</h2><p><a href="media/reelside-press.zip">Icon and nine screenshots (ZIP)</a>. You may use them in any article about Reelside. Made by Mehmet Fatih Göçgün, an independent developer.</p></div>
 </div>
-<h2>On iPhone Duo the phone is the machine</h2>
-<p>Shut, the outer screen is the player. Open the phone and you open the door. Leave it half open on a table and it becomes a record player with its cover up.</p>
-<img class="wide" src="media/duo-open.jpg" alt="Reelside on an open iPhone Duo: tapes on the left, player on the right" width="1400" height="985">
-<h2>What it plays</h2>
-<p>MP3, AAC, ALAC, FLAC, WAV and AIFF files you add, and songs you own in your Music library. Three starter tapes are in the rack from the first moment. <b>Songs streamed with an Apple Music subscription are protected and cannot be played.</b></p>
-<p>New to playing files on a phone? Read <a href="play-mp3-on-iphone.html">how to play your own MP3 and FLAC files on iPhone</a>.</p>
-<h2 id="support">Support</h2>
-<p>Questions or a problem? <a href="https://github.com/mehmetfg/reelside-site/issues">Write to us here</a>; we read every message.</p>
-<h2>How do I add music?</h2>
-<p>Open the shelf, tap the list button, then the plus button. Pick audio files or a folder, or allow the Music library to use songs you own. You can also copy files into the Reelside folder in the Files app.</p>
-<h2>Starter tapes</h2>
-<p>Mozart, <i>Eine kleine Nachtmusik</i> (Musopen, public domain); Mozart, <i>Rondo alla Turca</i> (Romuald Greiss, public domain); Bach, <i>Goldberg Variations: Aria</i> (Kimiko Ishizaka, Open Goldberg Variations, CC0); Albinoni, <i>Oboe Concerto Op. 9 No. 2: Adagio</i> (Musopen, CC0).</p>
-<h2>Press</h2>
-<p><a href="media/reelside-press.zip">Icon and nine screenshots (ZIP)</a>. You may use them in any article about Reelside. Made by Mehmet Fatih Göçgün, an independent developer.</p>
-<p><a href="privacy.html">Privacy Policy</a></p>
+<small>The machine on this page is the 3D model from the app. The page keeps your tape title and color in this browser only. <a href="privacy.html">Privacy Policy</a></small>
+</footer>
+<script type="module" src="stage/stage.js"></script>
+</body>
 </html>
